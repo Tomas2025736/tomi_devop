@@ -3,6 +3,7 @@ on:
   push:
     branches: 
         - main
+        - ramma1
 
 
 jobs:
